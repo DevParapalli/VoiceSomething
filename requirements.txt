@@ -99,7 +99,7 @@ pyyaml==6.0.2
     #   huggingface-hub
 rapidfuzz==3.13.0
     # via voicesomething (pyproject.toml)
-requests==2.32.3
+requests==2.32.4
     # via
     #   huggingface-hub
     #   pooch
