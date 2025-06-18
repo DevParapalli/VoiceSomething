@@ -135,7 +135,7 @@ threadpoolctl==3.6.0
     # via scikit-learn
 tokenizers==0.21.1
     # via faster-whisper
-torch==2.6.0
+torch==2.7.1
     # via resemblyzer
 tqdm==4.67.1
     # via
