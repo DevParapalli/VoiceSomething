@@ -87,7 +87,7 @@ pocketsphinx==5.0.4
     # via voicesomething (pyproject.toml)
 pooch==1.8.2
     # via librosa
-protobuf==6.30.2
+protobuf==6.33.5
     # via onnxruntime
 pycparser==2.22
     # via cffi
